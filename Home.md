@@ -1,5 +1,5 @@
-Welcome to the DashboardFx wiki!
+<h1> Welcome to the DashboardFx wiki! </h1>
 
-![Dashboard](dashlight.png)
+This wiki is the main source of documentation for developers working with (or contributing to) the DashboardFX project.
 
-![Dashboard](model1.png)
+ First, take a look in the main structure, that contain three directories.. 
