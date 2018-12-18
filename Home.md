@@ -9,3 +9,7 @@ First, take a look in the main structure, that contain three directories.
 This is my local structure, unlike the git repository, you can see more directories or extra files not versioned,
 as annotation.txt, out or .idea, are local files created by IDE or do not have 
 relation to the project.
+
+In the folders source(src) and in lib(library), contain what is necessary to carry for an idea.
+Inside the lib folder, I put the dependencies for this project as several jars, that I am always update, 
+I like keep the folder in local, in src we have:
