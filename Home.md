@@ -15,7 +15,9 @@ Inside the lib folder, I put the dependencies for this project as several jars, 
 I like keep the folder in local, in src we have:
 
 * [Module](#module)
-* [Control](control)
-* [Theme](theme) 
+* [Control](#control)
+* [Theme](#theme) 
 
+### Module
 ### Control
+### Theme
