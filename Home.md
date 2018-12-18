@@ -1,4 +1,4 @@
-<h1> Welcome to the DashboardFx wiki! </h1>
+<h3> Welcome to the DashboardFx wiki! </h3>
 
 This wiki is the main source of documentation for developers working with (or contributing to) the DashboardFX project.
 
