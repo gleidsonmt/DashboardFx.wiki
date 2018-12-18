@@ -19,8 +19,6 @@ I like keep the folder in local, in src we have:
 * [Theme](#theme) 
 
 ### Module
-
-Control is a folder of the global dashboard control, where the classes included can be called any part of the project.
-
 ### Control
+Control is a folder of the global dashboard control, where the classes included can be called any part of the project.
 ### Theme
