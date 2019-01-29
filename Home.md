@@ -25,4 +25,4 @@ Global is a folder of the global dashboard control, where the classes included c
 ### Module
 The module contains the structures, views, and media of the application.
 ### Theme
-The theme contains the parts of the stylization the CSS and fonts, organized in a [CSS_System](Tree) for the scene.
+The theme contains the parts of the stylization the CSS and fonts, organized in a [Tree](CSS_System) for the scene.
