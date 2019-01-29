@@ -4,7 +4,7 @@ This wiki is the main source of documentation for developers working with (or co
 
 First, take a look in the main structure, that contain three directories.
 
-![Directories](directories.jpg)
+![Directories](Tree.png)
 
 This is my local structure, unlike the git repository, you can see more directories or extra files not versioned,
 as annotation.txt, out or .idea, are local files created by IDE or do not have 
