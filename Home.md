@@ -21,8 +21,8 @@ I like to keep the folder in local, in src we have:
 * [Theme](#theme) 
 
 ### Global
-The module contains the structures, views, and media of the application.
-### Module
 Global is a folder of the global dashboard control, where the classes included can be called any part of the project.
+### Module
+The module contains the structures, views, and media of the application.
 ### Theme
 The theme contains the parts of the stylization the CSS and fonts, organized in a [tree](Tree) for the scene.
