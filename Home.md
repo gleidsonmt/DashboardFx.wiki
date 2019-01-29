@@ -11,16 +11,16 @@ as annotation.txt, out or .idea, are local files created by IDE or do not have
 relation to the project.
 
 In the folders source(src) and in lib(library), contain what is necessary to carry for an idea.
-Inside the lib folder, I put the dependencies for this project as several jars, that I am always update, 
-I like keep the folder in local, in src we have:
+Inside the lib folder, I put the dependencies for this project as several jars, that I always update, 
+I like to keep the folder in local, in src we have:
 
+* [Global](#Global)
 * [Module](#module)
-* [Control](#control)
 * [Theme](#theme) 
 
-### Module
+### Global
 The module contains the structures, views, and media of the application.
-### Control
-Control is a folder of the global dashboard control, where the classes included can be called any part of the project.
+### Module
+Global is a folder of the global dashboard control, where the classes included can be called any part of the project.
 ### Theme
-The theme contains the parts of the stylization the css and fonts, organized in a [tree](Tree) for the scene.
+The theme contains the parts of the stylization the CSS and fonts, organized in a [tree](Tree) for the scene.
