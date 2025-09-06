@@ -11,8 +11,8 @@ To my effort and passion to maintaing peopple passionate JavaFx I create this pr
 
 ### 🗺️ Stucture
 
-To maintain and build some examples it's necessary some strucuture to avoid been lost.
-I've deciding to maintaing three basics projects.
+To maintain and build some examples it's necessary some strucuture to avoid been lost.  
+I've deciding to maintaing three basics projects.  
 This projects are used as github modules.
 
 #### The Presentation ()
