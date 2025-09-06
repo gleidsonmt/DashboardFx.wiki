@@ -8,3 +8,17 @@ For years I've been with a lot of examples around the javafx ecosystem, felas th
 But at the same time you can see some libs fell down in the limbo, perhaps java is really compatible with other versions, and its sintaxes doesn't have too brutal diferences.
 
 To my effort and passion to maintaing peopple passionate JavaFx I create this project and visions.
+
+### 🗺️ Stucture
+
+At first seight in imperative style, I fell in love.
+This style can be easy to understand and set a flux of actions to build things.
+
+I've deciding to maintaing three basics projects.
+
+The Presentation ()
+
+The Codeblocks
+
+The Glad ()
+
