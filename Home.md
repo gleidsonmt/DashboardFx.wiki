@@ -27,6 +27,18 @@ This projects are used as github modules.
 At first seight in imperative style, I fell in love.  
 This style can be easy to understand and set a flux of actions to build things.
 
+#### [Codeblocks](Codeblocks)
+
+```java
+   new BlockCode()
+      .theme(Theme.GITHUB)
+      .codeType(CodeType.JAVA)
+      .content("MyCode code = new Code();")
+      .build();
+```
+
+#### [Presentation](Presentation)
+
 ```java
 presentation
   .h1("Welcome")
@@ -35,12 +47,14 @@ presentation
         Lorem ipsum dolor color,
         Lorem ipsum dolor color,
         """)
+  .code("""
+        String string = new String("Welcome");
+        """);
   .build();
 ```
 
 
-#### [Codeblocks](Codeblocks)
 
-#### [Glad](Glad )
+#### [Glad](Glad)
 
 
