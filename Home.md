@@ -1,20 +1,7 @@
 ## 😀 Welcome to the DashboardFx wiki!
 ---
 
-<!-- TOC -->
-* [Proposal](#Proposal)
-* [📑 Overview](#-overview)
-* [💻 Environment](#-environment)
-* [☕ Running](#-running)
-* [🚀 Installing](#-installing)
-* [📺 On Youtube](#-on-youtube)
-* [🛠 Enhancements](#-enhancements-)
-* [📫 Contributing to Project](#-contributing-to-project)
-* [😄 Be a contributor<br>](#-be-a-contributorbr)
-* [📝 License](#-license)
-<!-- TOC -->
-
-### 🗺️ Proposal
+### 📑 Proposal
 
 For years I've been with a lot of examples around the javafx ecosystem, felas that can help me to understand how programing can be used to group that all have passsion for techonology.
 
