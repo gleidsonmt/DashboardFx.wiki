@@ -13,3 +13,9 @@
 * [😄 Be a contributor<br>](#-be-a-contributorbr)
 * [📝 License](#-license)
 <!-- TOC -->
+
+### Proposal
+
+For years I've been with a lot of examples around the javafx ecosystem, felas that can help me to understand how programing can be used to group that all have passsion for techonology.
+
+But at the same time you can see some libs fell down in the limbo, perhaps java is really compatible with other versions, and its sintaxes doesn't have too brutal diferences.
