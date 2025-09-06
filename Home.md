@@ -24,3 +24,10 @@ The Codeblocks
 
 The Glad ()
 
+```mermaid
+graph TD;
+    A-->B;
+    A-->C;
+    B-->D;
+    C-->D;
+```
