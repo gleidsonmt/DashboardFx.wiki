@@ -1,5 +1,15 @@
-## Welcome to the DashboardFx wiki!
+## 😀 Welcome to the DashboardFx wiki!
+---
 
-### This wiki is the main source of documentation for developers working with (or contributing to) the DashboardFX project.
-
-
+<!-- TOC -->
+* [DashboardFx](#dashboardfx)
+* [📑 Overview](#-overview)
+* [💻 Environment](#-environment)
+* [☕ Running](#-running)
+* [🚀 Installing](#-installing)
+* [📺 On Youtube](#-on-youtube)
+* [🛠 Enhancements](#-enhancements-)
+* [📫 Contributing to Project](#-contributing-to-project)
+* [😄 Be a contributor<br>](#-be-a-contributorbr)
+* [📝 License](#-license)
+<!-- TOC -->
