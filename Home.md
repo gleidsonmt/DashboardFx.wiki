@@ -28,6 +28,7 @@ At first seight in imperative style, I fell in love.
 This style can be easy to understand and set a flux of actions to build things.
 
 #### [Codeblocks](Codeblocks)
+...
 
 ```java
    new BlockCode()
@@ -38,6 +39,7 @@ This style can be easy to understand and set a flux of actions to build things.
 ```
 
 #### [Presentation](Presentation)
+...
 
 ```java
 presentation
@@ -54,7 +56,5 @@ presentation
 ```
 
 
-
 #### [Glad](Glad)
-
-
+...
