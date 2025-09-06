@@ -1,5 +1,5 @@
-### Welcome to the DashboardFx wiki!
+## Welcome to the DashboardFx wiki!
 
-This wiki is the main source of documentation for developers working with (or contributing to) the DashboardFX project.
+### This wiki is the main source of documentation for developers working with (or contributing to) the DashboardFX project.
 
 
