@@ -11,12 +11,14 @@ To my effort and passion to maintaing peopple passionate JavaFx I create this pr
 
 ### 🗺️ Stucture
 
+To maintain and build some examples it's necessary some strucuture to avoid been lost.
+I've deciding to maintaing three basics projects.
+This projects are used as github modules.
+
+#### The Presentation ()
+
 At first seight in imperative style, I fell in love.  
 This style can be easy to understand and set a flux of actions to build things.
-
-I've deciding to maintaing three basics projects.
-
-The Presentation ()
 
 The Codeblocks
 
