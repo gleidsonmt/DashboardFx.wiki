@@ -2,7 +2,7 @@
 ---
 
 <!-- TOC -->
-* [DashboardFx](#dashboardfx)
+* [Proposal](#Proposal)
 * [📑 Overview](#-overview)
 * [💻 Environment](#-environment)
 * [☕ Running](#-running)
@@ -14,7 +14,7 @@
 * [📝 License](#-license)
 <!-- TOC -->
 
-### Proposal
+### 🗺️ Proposal
 
 For years I've been with a lot of examples around the javafx ecosystem, felas that can help me to understand how programing can be used to group that all have passsion for techonology.
 
