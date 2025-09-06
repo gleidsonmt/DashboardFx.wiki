@@ -1,4 +1,4 @@
-## 😀 Welcome to the DashboardFx wiki!
+ 😀 Welcome to the DashboardFx wiki!
 ---
 
 <!-- TOC -->
